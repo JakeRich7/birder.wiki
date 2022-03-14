@@ -10,12 +10,12 @@
 * '/api/csrf/restore' [get]
 * '/api/session' [get, post, delete]
 * '/api/users' [post]
-### discover
+### Discover
 * '/discover' [get]
 * '/discover/:birdId' [get]
-### sightings
+### Sightings
 * '/sightings' [get, post]
 * '/sightings/sightingId' [update, delete]
-### comments
+### Comments
 * '/comments' [get, post]
 * '/comments/commentId' [update, delete]

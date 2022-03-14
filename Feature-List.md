@@ -1,6 +1,7 @@
 Birder is a website for birdwatchers!
 
 Very similar to, and modeled after websites 'ebird.org' and 'audubon.org'
+(Not a clone, but inspired by)
 
 ## Required:
 

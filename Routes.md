@@ -4,6 +4,7 @@
 * '/signup'
 * '/discover'
 * '/mybirder'
+* '/about'
 
 ## Backend Routes
 ### User Auth

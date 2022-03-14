@@ -1,3 +1,6 @@
+## Home
+* Any user may visit the home/splash page '/'.
+
 ## USERS
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for a user account via a sign-up form.
@@ -81,9 +84,6 @@ _**Delete**_
 * As a logged in user:
   * I would like to be able to delete my comments, when on the '/discover/*birdId' page
     * So that I can remove comments that I later would like to retract or simply discard
-
-## Home
-* Any user may visit the home/splash page '/'.
 
 ## About
 * Any user may visit the about page '/about'

@@ -3,7 +3,7 @@ Welcome to the birder wiki!
 ## [Database Schema ](https://github.com/JakeRich7/birder/wiki/Database-Schema)
 Database Schema
 
-## [Wirefram ](https://github.com/JakeRich7/birder/wiki/User-Stories)
+## [Wireframe ](https://github.com/JakeRich7/birder/wiki/User-Stories)
 Simple Wireframe
 
 ## [Feature List ](https://github.com/JakeRich7/birder/wiki/Feature-List)

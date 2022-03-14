@@ -81,3 +81,11 @@ _**Delete**_
 * As a logged in user:
   * I would like to be able to delete my comments, when on the '/discover/*birdId' page
     * So that I can remove comments that I later would like to retract or simply discard
+
+## Home
+* Any user may visit the home/splash page '/'.
+
+## About
+* Any user may visit the about page '/about'
+  * So that they may learn about the birder!
+  * Also so that they may be able to access links to my github and linkedIn

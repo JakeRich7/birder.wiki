@@ -45,11 +45,12 @@ _**Read**_
 ## MyBirder
 * As a logged in user, I want to have access to a 'mybirder' button on the navigation bar, that will redirect me to the URL '/mybirder'
   * So that I may see bird sighting posts, and all comments associated with my sightings
-  * And add, update, and delete bird sighting posts associated with my userId
+  * And update, and delete bird sighting posts associated with my userId
+
 ### Sightings
 _**Create**_
 * As a logged in user:
-  * I would like to be able to add bird sightings, when on the '/mybirder' page
+  * I would like to be able to add bird sightings, when on the '/discover/:birdId' page
     * So that others may see and comment on my sightings
 
 _**Read**_
@@ -58,31 +59,31 @@ _**Read**_
 
 _**Update**_
 * As a logged in user:
-  * I would like to be able to update my bird sightings, when on the '/mybirder' page OR when on the '/discover/*birdId' page
+  * I would like to be able to update my bird sightings, when on the '/mybirder' page OR when on the '/discover/:birdId' page
     * So that I can have more control over the contents of my sightings
 
 _**Delete**_
 * As a logged in user:
-  * I would like to be able to delete my sightings, when on the '/mybirder' page OR when on the '/discover/*birdId' page
+  * I would like to be able to delete my sightings, when on the '/mybirder' page OR when on the '/discover/:birdId' page
     * So that I can have more control over the all of my sightings
 
 ### Comments
 _**Create**_
 * As a logged in user:
-  * I would like to be able comment on others users sightings, when on the '/discover/*birdId' page
+  * I would like to be able comment on others users sightings, when on the '/discover/:birdId' page
     * So that this website can have a stronger feel of community
 
 _**Read**_
-* Any user may see all comments from all sightings, when on the '/discover/*birdId' page
+* Any user may see all comments from all sightings, when on the '/discover/:birdId' page
 
 _**Update**_
 * As a logged in user:
-  * I would like to be able to update my comments, when on the '/discover/*birdId' page
+  * I would like to be able to update my comments, when on the '/discover/:birdId' page
     * So that I can have more control over the contents of my comments
 
 _**Delete**_
 * As a logged in user:
-  * I would like to be able to delete my comments, when on the '/discover/*birdId' page
+  * I would like to be able to delete my comments, when on the '/discover/:birdId' page
     * So that I can remove comments that I later would like to retract or simply discard
 
 ## About
